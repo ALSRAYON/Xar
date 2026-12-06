@@ -1,1 +1,13 @@
-
+name: KiwMenuPaper
+version: 1.2.0
+main: com.kiwmenu.KiwMenuPlugin
+api-version: '1.21'
+commands:
+  menu:
+    description: Membuka Kiw Menu (Member & Admin)
+    aliases: [mm, kiwmenu]
+permissions:
+  kiwmenu.admin:
+    description: Akses Admin Menu dan Player Manager
+    default: op
+    
